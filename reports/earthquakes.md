@@ -4,41 +4,43 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-11-30 06:13 | 56 | 14 quakes |
+| 2026-12-01 01:04 | 152 | 17 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
-| M 6.0+   (strong) | 2 | M 7.4 — 295 km ESE of Attu Station, Alaska |
-| M 5.0-5.9 (moderate) | 8 | M 5.6 — 287 km ESE of Attu Station, Alaska |
-| M 4.0-4.9 (light) | 24 | M 4.8 — Rat Islands, Aleutian Islands, Alaska |
-| M 2.5-3.9 (minor) | 22 | M 3.5 — 8 km WSW of Hermosa Beach, CA |
+| M 6.0+   (strong) | 3 | M 7.4 — 295 km ESE of Attu Station, Alaska |
+| M 5.0-5.9 (moderate) | 14 | M 5.6 — 287 km ESE of Attu Station, Alaska |
+| M 4.0-4.9 (light) | 73 | M 4.9 — 296 km ESE of Attu Station, Alaska |
+| M 2.5-3.9 (minor) | 62 | M 3.9 — 289 km ESE of Attu Station, Alaska |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 11-29 06:00 | 2 | ██ |
-| 11-29 07:00 | 1 | █ |
-| 11-29 08:00 | 2 | ██ |
-| 11-29 11:00 | 2 | ██ |
-| 11-29 12:00 | 2 | ██ |
-| 11-29 14:00 | 2 | ██ |
-| 11-29 15:00 | 2 | ██ |
-| 11-29 16:00 | 1 | █ |
-| 11-29 17:00 | 3 | ███ |
-| 11-29 19:00 | 1 | █ |
-| 11-29 20:00 | 2 | ██ |
-| 11-29 21:00 | 3 | ███ |
-| 11-29 22:00 | 1 | █ |
-| 11-29 23:00 | 1 | █ |
-| 11-30 00:00 | 2 | ██ |
 | 11-30 01:00 | 1 | █ |
-| 11-30 02:00 | 1 | █ |
-| 11-30 03:00 | 14 | ██████████████ |
-| 11-30 04:00 | 7 | ███████ |
-| 11-30 05:00 | 6 | ██████ |
+| 11-30 02:00 | 2 | ██ |
+| 11-30 03:00 | 17 | █████████████████ |
+| 11-30 04:00 | 13 | █████████████ |
+| 11-30 05:00 | 15 | ███████████████ |
+| 11-30 06:00 | 12 | ████████████ |
+| 11-30 07:00 | 16 | ████████████████ |
+| 11-30 08:00 | 7 | ███████ |
+| 11-30 09:00 | 7 | ███████ |
+| 11-30 10:00 | 9 | █████████ |
+| 11-30 11:00 | 6 | ██████ |
+| 11-30 12:00 | 4 | ████ |
+| 11-30 13:00 | 8 | ████████ |
+| 11-30 14:00 | 4 | ████ |
+| 11-30 15:00 | 9 | █████████ |
+| 11-30 16:00 | 2 | ██ |
+| 11-30 17:00 | 2 | ██ |
+| 11-30 18:00 | 3 | ███ |
+| 11-30 19:00 | 6 | ██████ |
+| 11-30 20:00 | 3 | ███ |
+| 11-30 21:00 | 3 | ███ |
+| 11-30 23:00 | 3 | ███ |
 
 ## Strongest quake in the window
 
@@ -57,12 +59,12 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | field | value |
 | --- | --- |
-| magnitude | M 3.5 |
-| where | 8 km WSW of Hermosa Beach, CA |
-| felt by | 741 people |
-| when (UTC) | 2026-11-30 00:47:32 |
+| magnitude | M 4.4 |
+| where | 18 km SE of Silver Springs, Nevada |
+| felt by | 750 people |
+| when (UTC) | 2026-11-30 18:01:30 |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/ci41583048)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657)
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
