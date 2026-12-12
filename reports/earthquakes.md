@@ -4,66 +4,64 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-11 05:18 | 38 | 3 quakes |
+| 2026-12-12 05:07 | 41 | 5 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
-| M 5.0-5.9 (moderate) | 3 | M 5.2 — 8 km NNW of Minto, Alaska |
-| M 4.0-4.9 (light) | 13 | M 4.9 — 110 km E of Gualaquiza, Ecuador |
-| M 2.5-3.9 (minor) | 22 | M 3.8 — 235 km WSW of Adak, Alaska |
+| M 5.0-5.9 (moderate) | 4 | M 5.1 — 238 km W of Adak, Alaska |
+| M 4.0-4.9 (light) | 15 | M 4.9 — 120 km SSE of Sarangani, Philippines |
+| M 2.5-3.9 (minor) | 22 | M 3.5 — 23 km SSW of Larsen Bay, Alaska |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-10 05:00 | 3 | ███ |
-| 12-10 06:00 | 2 | ██ |
-| 12-10 07:00 | 2 | ██ |
-| 12-10 08:00 | 1 | █ |
-| 12-10 09:00 | 1 | █ |
-| 12-10 10:00 | 1 | █ |
-| 12-10 11:00 | 3 | ███ |
-| 12-10 12:00 | 1 | █ |
-| 12-10 13:00 | 1 | █ |
-| 12-10 16:00 | 3 | ███ |
-| 12-10 18:00 | 2 | ██ |
-| 12-10 19:00 | 2 | ██ |
-| 12-10 20:00 | 1 | █ |
-| 12-10 21:00 | 2 | ██ |
-| 12-10 23:00 | 1 | █ |
-| 12-11 00:00 | 3 | ███ |
-| 12-11 01:00 | 2 | ██ |
-| 12-11 02:00 | 3 | ███ |
-| 12-11 03:00 | 2 | ██ |
-| 12-11 04:00 | 1 | █ |
-| 12-11 05:00 | 1 | █ |
+| 12-11 05:00 | 4 | ████ |
+| 12-11 06:00 | 2 | ██ |
+| 12-11 07:00 | 5 | █████ |
+| 12-11 09:00 | 1 | █ |
+| 12-11 10:00 | 1 | █ |
+| 12-11 11:00 | 1 | █ |
+| 12-11 12:00 | 3 | ███ |
+| 12-11 13:00 | 1 | █ |
+| 12-11 14:00 | 1 | █ |
+| 12-11 15:00 | 3 | ███ |
+| 12-11 16:00 | 3 | ███ |
+| 12-11 19:00 | 4 | ████ |
+| 12-11 20:00 | 2 | ██ |
+| 12-11 21:00 | 1 | █ |
+| 12-11 22:00 | 1 | █ |
+| 12-12 00:00 | 2 | ██ |
+| 12-12 01:00 | 2 | ██ |
+| 12-12 02:00 | 3 | ███ |
+| 12-12 03:00 | 1 | █ |
 
 ## Strongest quake in the window
 
 | field | value |
 | --- | --- |
-| magnitude | M 5.2 |
-| where | 8 km NNW of Minto, Alaska |
-| when (UTC) | 2026-12-11 05:00:45 |
-| depth | 5 km |
-| coordinates | 65.22, -149.42 |
-| tsunami flag | no |
+| magnitude | M 5.1 |
+| where | 238 km W of Adak, Alaska |
+| when (UTC) | 2026-12-11 13:20:00 |
+| depth | 10 km |
+| coordinates | 51.63, 179.94 |
+| tsunami flag | yes |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg)
 
 ## Most reported as felt
 
 | field | value |
 | --- | --- |
-| magnitude | M 5.2 |
-| where | 8 km NNW of Minto, Alaska |
-| felt by | 784 people |
-| when (UTC) | 2026-12-11 05:00:45 |
+| magnitude | M 5.0 |
+| where | 77 km ENE of Mutsu, Japan |
+| felt by | 1 people |
+| when (UTC) | 2026-12-11 12:58:22 |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld)
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
