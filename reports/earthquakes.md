@@ -4,56 +4,64 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-15 09:29 | 33 | 5 quakes |
+| 2026-12-16 05:34 | 46 | 6 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
-| M 5.0-5.9 (moderate) | 3 | M 5.7 — 46 km ENE of Ossora, Russia |
-| M 4.0-4.9 (light) | 11 | M 4.8 — 48 km E of Ossora, Russia |
-| M 2.5-3.9 (minor) | 19 | M 3.4 — 159 km SE of Atka, Alaska |
+| M 5.0-5.9 (moderate) | 5 | M 5.7 — Bonin Islands, Japan region |
+| M 4.0-4.9 (light) | 18 | M 4.9 — 271 km SSW of Pagar Alam, Indonesia |
+| M 2.5-3.9 (minor) | 23 | M 3.9 — 6 km WSW of Kahaluu-Keauhou, Hawaii |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-14 09:00 | 1 | █ |
-| 12-14 10:00 | 2 | ██ |
-| 12-14 11:00 | 5 | █████ |
-| 12-14 14:00 | 2 | ██ |
-| 12-14 15:00 | 1 | █ |
-| 12-14 16:00 | 1 | █ |
-| 12-14 19:00 | 2 | ██ |
-| 12-14 20:00 | 1 | █ |
-| 12-14 21:00 | 4 | ████ |
-| 12-14 22:00 | 2 | ██ |
-| 12-14 23:00 | 2 | ██ |
-| 12-15 00:00 | 1 | █ |
-| 12-15 01:00 | 1 | █ |
-| 12-15 02:00 | 3 | ███ |
-| 12-15 04:00 | 1 | █ |
-| 12-15 06:00 | 1 | █ |
-| 12-15 08:00 | 2 | ██ |
-| 12-15 09:00 | 1 | █ |
+| 12-15 06:00 | 2 | ██ |
+| 12-15 08:00 | 3 | ███ |
+| 12-15 09:00 | 2 | ██ |
+| 12-15 11:00 | 2 | ██ |
+| 12-15 12:00 | 2 | ██ |
+| 12-15 13:00 | 3 | ███ |
+| 12-15 14:00 | 2 | ██ |
+| 12-15 15:00 | 1 | █ |
+| 12-15 17:00 | 3 | ███ |
+| 12-15 18:00 | 2 | ██ |
+| 12-15 19:00 | 3 | ███ |
+| 12-15 20:00 | 1 | █ |
+| 12-15 22:00 | 6 | ██████ |
+| 12-15 23:00 | 2 | ██ |
+| 12-16 00:00 | 1 | █ |
+| 12-16 01:00 | 1 | █ |
+| 12-16 02:00 | 6 | ██████ |
+| 12-16 03:00 | 3 | ███ |
+| 12-16 04:00 | 1 | █ |
 
 ## Strongest quake in the window
 
 | field | value |
 | --- | --- |
 | magnitude | M 5.7 |
-| where | 46 km ENE of Ossora, Russia |
-| when (UTC) | 2026-12-14 10:08:23 |
-| depth | 10 km |
-| coordinates | 59.41, 163.83 |
+| where | Bonin Islands, Japan region |
+| when (UTC) | 2026-12-16 01:00:48 |
+| depth | 567.1 km |
+| coordinates | 27.42, 138.92 |
 | tsunami flag | no |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx)
 
 ## Most reported as felt
 
-_No felt reports in the window._
+| field | value |
+| --- | --- |
+| magnitude | M 3.9 |
+| where | 6 km WSW of Kahaluu-Keauhou, Hawaii |
+| felt by | 325 people |
+| when (UTC) | 2026-12-15 22:24:53 |
+
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267)
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
