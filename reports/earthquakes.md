@@ -4,7 +4,7 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-16 05:34 | 46 | 6 quakes |
+| 2026-12-16 20:47 | 42 | 6 quakes |
 
 ## By magnitude band
 
@@ -12,24 +12,13 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
 | M 5.0-5.9 (moderate) | 5 | M 5.7 — Bonin Islands, Japan region |
-| M 4.0-4.9 (light) | 18 | M 4.9 — 271 km SSW of Pagar Alam, Indonesia |
-| M 2.5-3.9 (minor) | 23 | M 3.9 — 6 km WSW of Kahaluu-Keauhou, Hawaii |
+| M 4.0-4.9 (light) | 12 | M 4.9 — 27 km E of Marihatag, Philippines |
+| M 2.5-3.9 (minor) | 25 | M 3.9 — 6 km WSW of Kahaluu-Keauhou, Hawaii |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-15 06:00 | 2 | ██ |
-| 12-15 08:00 | 3 | ███ |
-| 12-15 09:00 | 2 | ██ |
-| 12-15 11:00 | 2 | ██ |
-| 12-15 12:00 | 2 | ██ |
-| 12-15 13:00 | 3 | ███ |
-| 12-15 14:00 | 2 | ██ |
-| 12-15 15:00 | 1 | █ |
-| 12-15 17:00 | 3 | ███ |
-| 12-15 18:00 | 2 | ██ |
-| 12-15 19:00 | 3 | ███ |
 | 12-15 20:00 | 1 | █ |
 | 12-15 22:00 | 6 | ██████ |
 | 12-15 23:00 | 2 | ██ |
@@ -38,6 +27,18 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | 12-16 02:00 | 6 | ██████ |
 | 12-16 03:00 | 3 | ███ |
 | 12-16 04:00 | 1 | █ |
+| 12-16 05:00 | 1 | █ |
+| 12-16 06:00 | 2 | ██ |
+| 12-16 07:00 | 2 | ██ |
+| 12-16 08:00 | 1 | █ |
+| 12-16 09:00 | 2 | ██ |
+| 12-16 10:00 | 3 | ███ |
+| 12-16 11:00 | 2 | ██ |
+| 12-16 13:00 | 1 | █ |
+| 12-16 17:00 | 2 | ██ |
+| 12-16 18:00 | 3 | ███ |
+| 12-16 19:00 | 1 | █ |
+| 12-16 20:00 | 1 | █ |
 
 ## Strongest quake in the window
 
@@ -58,7 +59,7 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | --- | --- |
 | magnitude | M 3.9 |
 | where | 6 km WSW of Kahaluu-Keauhou, Hawaii |
-| felt by | 325 people |
+| felt by | 340 people |
 | when (UTC) | 2026-12-15 22:24:53 |
 
 [USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267)
