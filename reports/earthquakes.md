@@ -4,28 +4,21 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-16 20:47 | 42 | 6 quakes |
+| 2026-12-17 04:41 | 36 | 6 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
-| M 5.0-5.9 (moderate) | 5 | M 5.7 — Bonin Islands, Japan region |
-| M 4.0-4.9 (light) | 12 | M 4.9 — 27 km E of Marihatag, Philippines |
-| M 2.5-3.9 (minor) | 25 | M 3.9 — 6 km WSW of Kahaluu-Keauhou, Hawaii |
+| M 5.0-5.9 (moderate) | 5 | M 5.7 — Rat Islands, Aleutian Islands, Alaska |
+| M 4.0-4.9 (light) | 12 | M 4.9 — 55 km ENE of Ossora, Russia |
+| M 2.5-3.9 (minor) | 19 | M 3.6 — 106 km NNE of Suárez, Puerto Rico |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-15 20:00 | 1 | █ |
-| 12-15 22:00 | 6 | ██████ |
-| 12-15 23:00 | 2 | ██ |
-| 12-16 00:00 | 1 | █ |
-| 12-16 01:00 | 1 | █ |
-| 12-16 02:00 | 6 | ██████ |
-| 12-16 03:00 | 3 | ███ |
 | 12-16 04:00 | 1 | █ |
 | 12-16 05:00 | 1 | █ |
 | 12-16 06:00 | 2 | ██ |
@@ -37,32 +30,30 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | 12-16 13:00 | 1 | █ |
 | 12-16 17:00 | 2 | ██ |
 | 12-16 18:00 | 3 | ███ |
-| 12-16 19:00 | 1 | █ |
-| 12-16 20:00 | 1 | █ |
+| 12-16 19:00 | 2 | ██ |
+| 12-16 20:00 | 2 | ██ |
+| 12-16 21:00 | 6 | ██████ |
+| 12-16 22:00 | 2 | ██ |
+| 12-16 23:00 | 1 | █ |
+| 12-17 03:00 | 1 | █ |
+| 12-17 04:00 | 2 | ██ |
 
 ## Strongest quake in the window
 
 | field | value |
 | --- | --- |
 | magnitude | M 5.7 |
-| where | Bonin Islands, Japan region |
-| when (UTC) | 2026-12-16 01:00:48 |
-| depth | 567.1 km |
-| coordinates | 27.42, 138.92 |
-| tsunami flag | no |
+| where | Rat Islands, Aleutian Islands, Alaska |
+| when (UTC) | 2026-12-16 21:13:02 |
+| depth | 146 km |
+| coordinates | 52.35, 178.2 |
+| tsunami flag | yes |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me)
 
 ## Most reported as felt
 
-| field | value |
-| --- | --- |
-| magnitude | M 3.9 |
-| where | 6 km WSW of Kahaluu-Keauhou, Hawaii |
-| felt by | 340 people |
-| when (UTC) | 2026-12-15 22:24:53 |
-
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267)
+_No felt reports in the window._
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
