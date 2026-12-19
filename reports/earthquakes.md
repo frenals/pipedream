@@ -4,29 +4,22 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-18 17:23 | 40 | 5 quakes |
+| 2026-12-19 03:53 | 47 | 5 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 1 | M 7.1 — East of Hokkaido, Japan |
-| M 5.0-5.9 (moderate) | 3 | M 5.9 — 76 km SSW of Ende, Indonesia |
-| M 4.0-4.9 (light) | 10 | M 4.9 — 100 km SSE of Lorengau, Papua New Guinea |
-| M 2.5-3.9 (minor) | 26 | M 3.9 — 9 km ESE of Lopez Point, CA |
+| M 5.0-5.9 (moderate) | 6 | M 5.9 — 76 km SSW of Ende, Indonesia |
+| M 4.0-4.9 (light) | 18 | M 4.9 — 17 km WSW of Charikar, Afghanistan |
+| M 2.5-3.9 (minor) | 22 | M 3.9 — 8 km ESE of Lopez Point, CA |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-17 17:00 | 1 | █ |
-| 12-17 18:00 | 1 | █ |
-| 12-17 21:00 | 1 | █ |
-| 12-17 22:00 | 2 | ██ |
-| 12-18 01:00 | 1 | █ |
-| 12-18 02:00 | 2 | ██ |
-| 12-18 03:00 | 5 | █████ |
-| 12-18 04:00 | 1 | █ |
+| 12-18 04:00 | 2 | ██ |
 | 12-18 05:00 | 2 | ██ |
 | 12-18 06:00 | 3 | ███ |
 | 12-18 07:00 | 2 | ██ |
@@ -35,8 +28,15 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | 12-18 11:00 | 1 | █ |
 | 12-18 12:00 | 3 | ███ |
 | 12-18 13:00 | 3 | ███ |
-| 12-18 15:00 | 2 | ██ |
+| 12-18 14:00 | 2 | ██ |
+| 12-18 15:00 | 3 | ███ |
 | 12-18 16:00 | 3 | ███ |
+| 12-18 17:00 | 1 | █ |
+| 12-18 18:00 | 2 | ██ |
+| 12-18 19:00 | 4 | ████ |
+| 12-18 20:00 | 2 | ██ |
+| 12-18 22:00 | 4 | ████ |
+| 12-18 23:00 | 3 | ███ |
 
 ## Strongest quake in the window
 
@@ -56,8 +56,8 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | field | value |
 | --- | --- |
 | magnitude | M 3.9 |
-| where | 9 km ESE of Lopez Point, CA |
-| felt by | 98 people |
+| where | 8 km ESE of Lopez Point, CA |
+| felt by | 107 people |
 | when (UTC) | 2026-12-18 12:49:37 |
 
 [USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136)
