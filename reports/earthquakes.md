@@ -4,53 +4,50 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-26 17:19 | 34 | 4 quakes |
+| 2026-12-27 04:22 | 29 | 4 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
-| M 5.0-5.9 (moderate) | 3 | M 5.5 — 199 km N of Palu, Indonesia |
-| M 4.0-4.9 (light) | 12 | M 4.9 — Mid-Indian Ridge |
-| M 2.5-3.9 (minor) | 19 | M 4.0 — 168 km NNW of The Valley, Anguilla |
+| M 5.0-5.9 (moderate) | 6 | M 5.5 — 190 km SSE of Baubau, Indonesia |
+| M 4.0-4.9 (light) | 7 | M 4.9 — Mid-Indian Ridge |
+| M 2.5-3.9 (minor) | 16 | M 3.7 — 2 km SSE of Ridgely, Tennessee |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-25 17:00 | 2 | ██ |
-| 12-25 18:00 | 2 | ██ |
-| 12-25 19:00 | 4 | ████ |
-| 12-25 20:00 | 1 | █ |
-| 12-25 21:00 | 2 | ██ |
-| 12-25 22:00 | 1 | █ |
-| 12-25 23:00 | 1 | █ |
-| 12-26 01:00 | 1 | █ |
-| 12-26 02:00 | 4 | ████ |
-| 12-26 03:00 | 2 | ██ |
 | 12-26 05:00 | 2 | ██ |
 | 12-26 06:00 | 1 | █ |
 | 12-26 07:00 | 2 | ██ |
-| 12-26 08:00 | 2 | ██ |
+| 12-26 08:00 | 4 | ████ |
 | 12-26 10:00 | 1 | █ |
 | 12-26 11:00 | 1 | █ |
 | 12-26 14:00 | 2 | ██ |
 | 12-26 15:00 | 2 | ██ |
 | 12-26 16:00 | 1 | █ |
+| 12-26 18:00 | 1 | █ |
+| 12-26 21:00 | 4 | ████ |
+| 12-26 22:00 | 3 | ███ |
+| 12-27 00:00 | 1 | █ |
+| 12-27 02:00 | 1 | █ |
+| 12-27 03:00 | 2 | ██ |
+| 12-27 04:00 | 1 | █ |
 
 ## Strongest quake in the window
 
 | field | value |
 | --- | --- |
 | magnitude | M 5.5 |
-| where | 199 km N of Palu, Indonesia |
-| when (UTC) | 2026-12-25 21:52:23 |
-| depth | 35 km |
-| coordinates | 0.89, 119.93 |
+| where | 190 km SSE of Baubau, Indonesia |
+| when (UTC) | 2026-12-26 21:08:37 |
+| depth | 639.4 km |
+| coordinates | -6.95, 123.47 |
 | tsunami flag | no |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf)
 
 ## Most reported as felt
 
@@ -58,7 +55,7 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | --- | --- |
 | magnitude | M 3.7 |
 | where | 2 km SSE of Ridgely, Tennessee |
-| felt by | 216 people |
+| felt by | 269 people |
 | when (UTC) | 2026-12-26 10:10:51 |
 
 [USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736)
