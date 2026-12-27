@@ -4,7 +4,7 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-27 04:22 | 29 | 4 quakes |
+| 2026-12-27 17:47 | 38 | 5 quakes |
 
 ## By magnitude band
 
@@ -12,29 +12,31 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
 | M 5.0-5.9 (moderate) | 6 | M 5.5 — 190 km SSE of Baubau, Indonesia |
-| M 4.0-4.9 (light) | 7 | M 4.9 — Mid-Indian Ridge |
-| M 2.5-3.9 (minor) | 16 | M 3.7 — 2 km SSE of Ridgely, Tennessee |
+| M 4.0-4.9 (light) | 13 | M 4.9 — 47 km NNE of Chamba, India |
+| M 2.5-3.9 (minor) | 19 | M 3.5 — 68 km ESE of Sand Point, Alaska |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-26 05:00 | 2 | ██ |
-| 12-26 06:00 | 1 | █ |
-| 12-26 07:00 | 2 | ██ |
-| 12-26 08:00 | 4 | ████ |
-| 12-26 10:00 | 1 | █ |
-| 12-26 11:00 | 1 | █ |
-| 12-26 14:00 | 2 | ██ |
-| 12-26 15:00 | 2 | ██ |
-| 12-26 16:00 | 1 | █ |
-| 12-26 18:00 | 1 | █ |
+| 12-26 18:00 | 3 | ███ |
 | 12-26 21:00 | 4 | ████ |
-| 12-26 22:00 | 3 | ███ |
-| 12-27 00:00 | 1 | █ |
+| 12-26 22:00 | 5 | █████ |
+| 12-27 00:00 | 4 | ████ |
+| 12-27 01:00 | 1 | █ |
 | 12-27 02:00 | 1 | █ |
 | 12-27 03:00 | 2 | ██ |
-| 12-27 04:00 | 1 | █ |
+| 12-27 04:00 | 2 | ██ |
+| 12-27 05:00 | 2 | ██ |
+| 12-27 06:00 | 2 | ██ |
+| 12-27 07:00 | 1 | █ |
+| 12-27 08:00 | 2 | ██ |
+| 12-27 09:00 | 2 | ██ |
+| 12-27 10:00 | 1 | █ |
+| 12-27 11:00 | 2 | ██ |
+| 12-27 12:00 | 1 | █ |
+| 12-27 13:00 | 2 | ██ |
+| 12-27 15:00 | 1 | █ |
 
 ## Strongest quake in the window
 
@@ -53,12 +55,12 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | field | value |
 | --- | --- |
-| magnitude | M 3.7 |
-| where | 2 km SSE of Ridgely, Tennessee |
-| felt by | 269 people |
-| when (UTC) | 2026-12-26 10:10:51 |
+| magnitude | M 4.9 |
+| where | 47 km NNE of Chamba, India |
+| felt by | 7 people |
+| when (UTC) | 2026-12-27 12:29:03 |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp)
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
