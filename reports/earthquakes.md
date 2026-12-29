@@ -4,38 +4,40 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | generated (UTC) | events | busiest hour |
 | --- | --- | --- |
-| 2026-12-28 21:58 | 39 | 6 quakes |
+| 2026-12-29 05:56 | 36 | 5 quakes |
 
 ## By magnitude band
 
 | band | events | strongest |
 | --- | --- | --- |
 | M 6.0+   (strong) | 0 | - |
-| M 5.0-5.9 (moderate) | 7 | M 5.6 — 295 km E of Levuka, Fiji |
-| M 4.0-4.9 (light) | 14 | M 4.9 — Fiji region |
-| M 2.5-3.9 (minor) | 18 | M 3.4 — 99 km NNW of Charlotte Amalie, U.S. Virgin Islands |
+| M 5.0-5.9 (moderate) | 6 | M 5.6 — 295 km E of Levuka, Fiji |
+| M 4.0-4.9 (light) | 11 | M 4.9 — Fiji region |
+| M 2.5-3.9 (minor) | 19 | M 3.4 — 99 km NNW of Charlotte Amalie, U.S. Virgin Islands |
 
 ## Events per UTC hour
 
 | hour (UTC) | events | histogram |
 | --- | --- | --- |
-| 12-27 22:00 | 3 | ███ |
-| 12-27 23:00 | 1 | █ |
-| 12-28 00:00 | 6 | ██████ |
-| 12-28 01:00 | 2 | ██ |
-| 12-28 02:00 | 4 | ████ |
 | 12-28 06:00 | 1 | █ |
-| 12-28 07:00 | 4 | ████ |
-| 12-28 08:00 | 1 | █ |
+| 12-28 07:00 | 5 | █████ |
+| 12-28 08:00 | 2 | ██ |
 | 12-28 10:00 | 1 | █ |
 | 12-28 11:00 | 4 | ████ |
-| 12-28 12:00 | 1 | █ |
+| 12-28 12:00 | 3 | ███ |
 | 12-28 13:00 | 2 | ██ |
 | 12-28 14:00 | 3 | ███ |
 | 12-28 15:00 | 1 | █ |
 | 12-28 17:00 | 2 | ██ |
 | 12-28 18:00 | 1 | █ |
 | 12-28 19:00 | 2 | ██ |
+| 12-28 21:00 | 1 | █ |
+| 12-28 23:00 | 2 | ██ |
+| 12-29 00:00 | 1 | █ |
+| 12-29 01:00 | 2 | ██ |
+| 12-29 02:00 | 1 | █ |
+| 12-29 04:00 | 1 | █ |
+| 12-29 05:00 | 1 | █ |
 
 ## Strongest quake in the window
 
@@ -54,12 +56,12 @@ Every earthquake on Earth of magnitude 2.5 or greater in the last 24 hours, stra
 
 | field | value |
 | --- | --- |
-| magnitude | M 2.9 |
-| where | 3 km NE of San Ramon, CA |
-| felt by | 74 people |
-| when (UTC) | 2026-12-28 00:10:02 |
+| magnitude | M 3.1 |
+| where | 10 km SSE of Midland, Texas |
+| felt by | 33 people |
+| when (UTC) | 2026-12-28 14:22:26 |
 
-[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/nc75484881)
+[USGS event page](https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zntsph)
 
 ---
 Gathered by [PipeDream](https://github.com/frenals/PipeDream) from the [USGS Feed API](https://earthquake.usgs.gov/fdsnws/event/1/). Refreshed every 12 hours by GitHub Actions.
